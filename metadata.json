@@ -1,0 +1,10 @@
+{
+  "name": "ShakespeareXOS",
+  "description": "Multi-mission tactical aerospace operating system with real-time flight telemetry, adaptive biomechanical logic, fault maintenance downloading, and certified compliance grids.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
